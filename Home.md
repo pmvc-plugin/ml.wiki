@@ -1,7 +1,8 @@
 
 ## PHP-ML
 * Library
-   * https://github.com/php-ai/php-ml
+   * https://gitlab.com/php-ai/php-ml
+   * <del>https://github.com/php-ai/php-ml</del>
 * Example
    * https://github.com/php-ai/php-ml-examples
  
