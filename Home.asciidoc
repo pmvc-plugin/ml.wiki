@@ -4,10 +4,10 @@ toc::[]
 
 == PHP-ML
 * Library
-   * https://gitlab.com/php-ai/php-ml
-   * +++<del>+++https://github.com/php-ai/php-ml+++</del>+++
+** https://gitlab.com/php-ai/php-ml
+** +++<del>+++https://github.com/php-ai/php-ml+++</del>+++
 * Example
-   * https://github.com/php-ai/php-ml-examples
+** https://github.com/php-ai/php-ml-examples
  
 == activation-function
 * http://moonmoonbirdchen.blogspot.tw/2017/04/activation-function.html
