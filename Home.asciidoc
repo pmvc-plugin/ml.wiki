@@ -6,6 +6,7 @@ toc::[]
 * Library
 ** https://gitlab.com/php-ai/php-ml
 ** +++<del>+++https://github.com/php-ai/php-ml+++</del>+++
+** https://php-ml.readthedocs.io/en/latest/
 * Example
 ** https://github.com/php-ai/php-ml-examples
  
